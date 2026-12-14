@@ -5,3 +5,4 @@
 - Initial project setup.
 - Created project documentation.
 - Initialized Git repository.
+- Added Member Registration feature
