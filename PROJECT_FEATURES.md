@@ -5,3 +5,4 @@ Pending implementation.
 
 ## T-02: Member Registration
 Pending implementation.
+- T-02: Member Registration
