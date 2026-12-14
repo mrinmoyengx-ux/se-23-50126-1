@@ -15,3 +15,4 @@ Course: Software Engineering
 This project demonstrates Git workflow management,
 branching, feature development, and collaboration
 using GitHub Pull Requests.
+Member Login Feature
